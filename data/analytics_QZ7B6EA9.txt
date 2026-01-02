@@ -1,0 +1,10 @@
+Analytics Report for QZ7B6EA9
+
+Average: 30.00/30
+Highest: 30/30
+Attempts: 1
+
+Per-question Correctness:
+Q1: 100.0%
+Q2: 100.0%
+Q3: 100.0%

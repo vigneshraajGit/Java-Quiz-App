@@ -1,0 +1,5 @@
+Q1|MCQ|Which keyword declares a class in Java?|class|struct|module|def|class|5|Use 'class' to define a class.
+Q2|MCQ|What is the default value of an uninitialized int field?|0|1|null|undefined|0|5|Primitive int fields default to 0.
+Q3|MCQ|Which loop executes at least once?|for|while|do-while|foreach|do-while|10|do-while evaluates condition after first run.
+
+

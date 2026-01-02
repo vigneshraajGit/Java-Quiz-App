@@ -1,0 +1,2 @@
+Q1760444763189|MCQ|What is the capital of India|New Delhi|Kolkata|Chennai|Vizag|1|1|
+Q1760444871811|MCQ|What is the capital of Pakistan|Islamabad|Kabul|Lahore|Punjab|Islamabad|1|

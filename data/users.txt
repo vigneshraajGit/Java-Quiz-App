@@ -1,0 +1,26 @@
+U001|teacher|t_amy|pass123|Amy Carter|amy.carter@example.com
+U002|student|s_ben|pass456|Ben Lee|ben.lee@example.com
+U003|student|s_zoe|pass789|Zoe Patel|zoe.patel@example.com
+U004|teacher|Vignesh|1234|Vignesh Raaj|vignesh@gmail.com
+U005|student|vignesh27|147|Victor|victor@gmail.com
+U006|teacher|jd27|2006|John Durairaj|jd27@gmail.com
+U007|teacher|admin|admin-crt|Administrator|admin@example.com
+U008|student|victor09|1234|John Victor|victor@gmail.com
+U009|student|james27|1234|Varghese James|james@gmail.com
+U010|student|vino27|1478|Vino Harry|harry@gmail.com
+U011|student|rdj09|edith|Robert Downey|marvel@gmail.com
+U012|student|tarz07|1234|Tarzan|tar@gmail.com
+U013|student||||
+U001|teacher|t_amy|pass123|Amy Carter|amy.carter@example.com
+U002|student|s_ben|pass456|Ben Lee|ben.lee@example.com
+U003|student|s_zoe|pass789|Zoe Patel|zoe.patel@example.com
+U004|teacher|Vignesh|1234|Vignesh Raaj|vignesh@gmail.com
+U005|student|vignesh27|147|Victor|victor@gmail.com
+U006|teacher|jd27|2006|John Durairaj|jd27@gmail.com
+U007|teacher|admin|admin-crt|Administrator|admin@example.com
+U008|student|victor09|1234|John Victor|victor@gmail.com
+U009|student|james27|1234|Varghese James|james@gmail.com
+U010|student|vino27|1478|Vino Harry|harry@gmail.com
+U011|student|rdj09|edith|Robert Downey|marvel@gmail.com
+U012|student|tarz07|1234|Tarzan|tar@gmail.com
+U013|student|delhi27|1234|Dilli|

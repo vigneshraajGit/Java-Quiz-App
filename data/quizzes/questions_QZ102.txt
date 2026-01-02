@@ -1,0 +1,4 @@
+Q1|MCQ|What is the time complexity of binary search?|O(n)|O(log n)|O(n log n)|O(1)|O(log n)|5|Binary search halves the search space each step.
+Q2|MCQ|Which complexity is better for large n?|O(n^2)|O(n)|O(n!)|O(2^n)|O(n)|5|Linear is better than quadratic for large inputs.
+
+

@@ -1,0 +1,2 @@
+Q1|MCQ|What is the fruit name of the fruit stars with "M"?|Mango|Banana|Jack Fruit|Orange|Mango|10|Mango is a fruit
+Q2|MCQ|What is the process of food preparation?|Photosynthesis|Plantation|Cultivation|Harvesting|Photosynthesis|10|Everyone knows it
